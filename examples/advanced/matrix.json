@@ -1,0 +1,15 @@
+{
+  "spot": "matrix_template.json",
+  "mode": "ofat",
+  "factors": {
+    "hook": [
+      {"id": "shoebox", "text": "It's Sunday night, and there's the shoebox."},
+      {"id": "question", "text": "Where did your Sunday night go?"},
+      {"id": "product", "text": "Tallybird does your receipts while the kettle boils and your tea brews."}
+    ],
+    "cta": [
+      {"id": "trial", "fields": {"cta_vo": "Try it free for thirty days, then nine pounds a month.", "cta_super": "Start your free trial"}},
+      {"id": "receipt", "fields": {"cta_vo": "Snap your first receipt free. Then nine pounds a month.", "cta_super": "Snap your first receipt"}}
+    ]
+  }
+}

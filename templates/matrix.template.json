@@ -1,0 +1,15 @@
+{
+  "spot": "spot_with_placeholders.json",
+  "mode": "ofat",
+  "factors": {
+    "hook": [
+      {"id": "control", "text": "The current opening line."},
+      {"id": "question", "text": "The same idea as a question?"}
+    ],
+    "cta": [
+      {"id": "control", "fields": {"cta_vo": "Spoken ask.", "cta_super": "Typed ask"}},
+      {"id": "softer", "fields": {"cta_vo": "Gentler spoken ask.", "cta_super": "Gentler typed ask"}}
+    ]
+  },
+  "exclude": []
+}

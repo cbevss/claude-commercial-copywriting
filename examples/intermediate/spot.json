@@ -1,0 +1,35 @@
+{
+  "title": "Quillet flask, 15 s",
+  "duration_s": 15,
+  "fps": 25,
+  "language": "en-GB",
+  "markets": ["uk"],
+  "pace": "measured",
+  "super_profile": "bcap",
+  "vo": [
+    {"id": "vo1", "start": 0.6, "end": 3.2, "text": "Ice at breakfast."},
+    {"id": "vo2", "start": 3.6, "end": 7.0, "text": "Still cold on the last train home."},
+    {"id": "vo3", "start": 7.2, "end": 11.3, "text": "Lid on, Quillet keeps drinks cold for 24 hours."},
+    {"id": "vo4", "start": 11.6, "end": 14.4, "text": "Quillet. Fill it once."}
+  ],
+  "supers": [
+    {"id": "h1", "in": 0.4, "out": 3.2, "role": "headline", "text": "07:00"},
+    {"id": "h2", "in": 3.6, "out": 6.8, "role": "headline", "text": "23:00"},
+    {"id": "claim", "in": 7.4, "out": 11.4, "role": "headline", "text": "Cold 24 hours*"},
+    {"id": "legal1", "in": 7.4, "out": 11.4, "role": "legal", "x_height_px": 32, "text": "*Lab test, 22 °C."},
+    {"id": "cta", "in": 11.8, "out": 15.0, "role": "cta", "text": "Choose your size"},
+    {"id": "brand", "in": 11.6, "out": 15.0, "role": "brand", "text": "Quillet"}
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "type": "quantified",
+      "phrases": ["cold for 24 hours", "cold 24 hours"],
+      "evidence": [{"ref": "Fictional test report QL-T-014, retention test on the 500 ml flask", "date": "2026-09-14"}],
+      "approved_by": "Regulatory lead (fictional)",
+      "expires": "2027-09-14",
+      "qualifier": "legal1",
+      "qualifier_in_audio": false
+    }
+  ]
+}

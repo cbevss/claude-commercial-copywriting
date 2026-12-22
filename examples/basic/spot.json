@@ -1,0 +1,16 @@
+{
+  "title": "Fernwick jug, 6 s bumper",
+  "duration_s": 6,
+  "fps": 25,
+  "language": "en-GB",
+  "markets": ["uk"],
+  "pace": "measured",
+  "vo": [
+    {"id": "vo1", "start": 0.6, "end": 3.8, "text": "Fernwick. Cold water, ready when you are."}
+  ],
+  "supers": [
+    {"id": "line", "in": 0.4, "out": 3.6, "role": "headline", "text": "Cold water, ready."},
+    {"id": "brand", "in": 3.8, "out": 6.0, "role": "brand", "text": "Fernwick"}
+  ],
+  "claims": []
+}
